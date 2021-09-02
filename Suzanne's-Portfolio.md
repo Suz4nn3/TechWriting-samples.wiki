@@ -1,3 +1,3 @@
-# Getting started with Technical Writing introduction 
+# Getting started with Technical Writing 
 
 ## An introduction
