@@ -1,3 +1,8 @@
+
+## Table of Contents
+1. [Introduction](#An-introduction)
+
+
 # Getting started with Technical Writing 
 
 ## An introduction
